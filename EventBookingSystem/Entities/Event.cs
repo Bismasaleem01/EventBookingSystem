@@ -13,5 +13,7 @@ namespace EventBookingSystem.Entities
         public Guid OrganizerId { get; set; }
         public User Organizer { get; set; } = null!;
         public EventStatus Status { get; set; } = EventStatus.Active;
+
+        public ICollection<TicketType> TicketTypes { get; set; } = [];
     }
 }
